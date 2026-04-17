@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        .image-container{
+            display: flex;
+            width:100%;
+        }
+        .image{
+            flex-grow:1;
+            visibility: hidden;
+        }
+    
+        .image img{
+            width:100%;
+            height:250px;
+            display:block;
+            object-fit: cover;
+        }
+        .btn{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            margin:5px;
+        }
+        .btn button{
+            padding:10px;
+            border:none;
+            border-radius: 10px;
+              background-color: #2563EB; /* Blue */
+             color: #FFFFFF; 
+            font-size: 1.2em;
+            font-weight: bold;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        h2{
+            visibility: hidden;
+            text-align: center;
+            font-size: 2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="btn">
+        <button>Show image</button>
+    </div>
+    <div class="image-container">
+        <div class="image">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmF0dXJlfGVufDB8fDB8fHww" alt="Nature image">
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bmF0dXJlfGVufDB8fDB8fHww" alt="Nature image2">
+    </div>
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1421789665209-c9b2a435e3dc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG5hdHVyZXxlbnwwfHwwfHx8MA%3D%3D" alt="nature3">
+    </div>
+    </div>
+        <h2>Image aayo haina mugi!</h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
